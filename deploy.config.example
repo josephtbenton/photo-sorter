@@ -1,0 +1,6 @@
+# Copy this file to `deploy.config` and fill in your own values.
+# `deploy.config` is gitignored so your personal NAS details stay local.
+
+NAS_HOST="192.168.1.100"
+NAS_USER="admin"
+NAS_PATH="/volume1/docker/photo-sorter"

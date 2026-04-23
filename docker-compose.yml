@@ -1,0 +1,15 @@
+version: "3.5"
+services:
+  photo-sorter:
+    build: .
+    container_name: photo-sorter
+    ports:
+      - "8099:8099"
+    volumes:
+      - ${PHOTOS_DIR:-/volume1/photos/Digital Camera Pics}:/photos
+      - ./static:/app/static
+      - ./server.py:/app/server.py
+    restart: unless-stopped
+    environment:
+      - PHOTOS_ROOT=/photos
+      - PORT=8099
